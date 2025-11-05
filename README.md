@@ -21,35 +21,20 @@ The project is organized into the following folders and files:
 project/
 
 ├── main.py
-
 │
-
 ├── core/
-
 │   ├── entities.py
-
 │   └── simulator.py
-
 │
-
 ├── algorithms/
-
 │   ├── aco.py
-
 │   ├── pso.py
-
 │   └── ga.py
-
 │
-
 ├── plotter/
-
 │   └── graph\_plotter.py
-
 │
-
 └── output/
-
 &nbsp;   └── uav\_mec\_comparison.png
 
 
